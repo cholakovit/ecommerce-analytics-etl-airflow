@@ -1,0 +1,11 @@
+[project]
+name = "ecommerce-analytics-pipeline"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0",
+    "pyarrow>=14.0",
+    "httpx>=0.25",
+    "kagglehub>=0.2",
+    "apache-airflow>=2.10,<3",
+]
